@@ -7,11 +7,12 @@ reusable commands.
 
 Aircad opens and saves DWG and DXF drawings with their layouts, blocks, and
 dimensions; imports and exports STEP, Rhino 3DM, glTF and GLB, STL, and OBJ;
-imports SVG; and exports drawing sets to PDF. Your assistant works on any
-drawing open in Aircad, whichever format it came from.
+imports SVG; and exports drawing sets to PDF. Your assistant works directly on
+your Aircad files in chat — viewing drawings inline, modeling in 3D, and
+importing or exporting files — with no open browser tab required.
 
-It works in Claude (chat, Cowork, and Claude Code), ChatGPT and Codex,
-Antigravity, and Gemini CLI.
+It works in Claude (web, desktop, mobile, Cowork, and Claude Code), ChatGPT
+and Codex, Antigravity, and Gemini CLI.
 
 ## Install
 
@@ -36,16 +37,20 @@ Any other MCP client can connect to the server directly at
 
 1. Install the plugin and connect Aircad. You sign in with your Aircad
    account; no server address or key to paste.
-2. Open a file in Aircad, in a browser tab or the desktop app.
-3. Ask for what you need: "What's in this drawing?", "Model a steel base
-   plate with four bolt holes", "Make a layout with plan and front views at
-   1:20", "Make a command that draws a slot from two points".
+2. Ask for what you need right in chat: "Show me my bracket drawing", "Model a
+   steel base plate with four bolt holes", "Make a layout with plan and front
+   views at 1:20 and export it to PDF", or "Import this STEP file into Aircad".
+3. Open any file in Aircad in your browser or desktop app whenever you want to
+   edit interactively, review assistant changes as tinted drafts on the canvas,
+   or save reusable commands.
 
-The first time an assistant works on a file, Aircad asks you to allow it.
-Every change arrives as a draft, tinted on the canvas, and lands only when
-you apply it in Aircad, unless you turn on Auto-apply file edits for that
-assistant. The assistant can list, open, create, and fork your files, but it
-can't delete, rename, move, or share them.
+When you work directly in chat, edits save to your file and show up in the
+inline viewer (and are full versions in your file's history). When you also
+have a file open in Aircad, the first time an assistant touches it Aircad asks
+you to allow it, and changes arrive as tinted drafts until you apply them
+(unless you turn on Auto-apply file edits for that assistant). The assistant
+can list, create, fork, import, and export your files, but it can't delete,
+rename, move, or share them.
 
 ## Skills
 
@@ -58,10 +63,10 @@ can't delete, rename, move, or share them.
 
 ## Data
 
-The assistant reaches only the files you allow, through `mcp.aircad.com`,
-while they are open in Aircad. What it reads and writes there is sent to the
-assistant you use, under that assistant's terms. The plugin itself is
-Markdown and JSON: it stores nothing and sends nothing on its own. See the
+The assistant reaches your Aircad files through `mcp.aircad.com` only after
+you sign in and approve it. What it reads and writes is sent to the assistant
+you use, under that assistant's terms. The plugin itself is Markdown and JSON:
+it stores nothing and sends nothing on its own. See the
 [privacy policy](https://aircad.com/privacy) and the
 [assistants guide](https://aircad.com/docs/assistants), which also covers
 disconnecting an assistant.

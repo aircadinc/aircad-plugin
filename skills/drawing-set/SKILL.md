@@ -58,18 +58,27 @@ the same thing twice across sheets.
 
 ## 5. Check it like a print
 
-Open each layout with a short `run_query_script` (`cad.editor.setActiveSpace`
-changes only what the user sees, not the file, and doesn't replace your
-draft), take a `screenshot`, and look for: views clipped by their viewport,
-text overlapping geometry or other text, dimensions inside the model's
-lines, empty or crowded sheets, and anything over the margins. Fix it in a
-new version of the whole script.
+Inspect every layout before you report.
+- When working directly in chat (`applied: true`): call `screenshot` with
+  `views` (up to 4 layouts per call, e.g.
+  `views: [{ space: "Layout 1" }, { space: "Layout 2" }]`) to inspect the
+  sheets in one round-trip, fix any issue with a follow-up `run_edit_script`,
+  and finish with `show_file` on the main layout (and `export_file` with
+  `format: "pdf"` if the user asked for a printable PDF).
+- When working in an open Aircad tab with a draft waiting: open each layout
+  with a short `run_query_script` (`cad.editor.setActiveSpace` changes only
+  what the user sees, not the file, and doesn't replace your draft), then
+  take a `screenshot`.
+
+Look for: views clipped by their viewport, text overlapping geometry or
+other text, dimensions inside the model's lines, empty or crowded sheets,
+and anything over the margins. Fix any problem before reporting.
 
 ## 6. Report
 
 List the sheets with what each shows and its scale, and anything you
-assumed (a paper size, a cut height). When the draft is waiting, say it's
-waiting for them to apply in Aircad.
+assumed (a paper size, a cut height). If a draft is waiting in an open
+Aircad tab, say it's waiting for them to apply in Aircad.
 
 For how layouts, viewports, and print preview work in the editor, call
 `docs_search` and link the page.

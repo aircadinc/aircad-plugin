@@ -1,7 +1,7 @@
 {
   "name": "aircad",
-  "version": "1.0.3",
-  "description": "Online CAD for 2D drafting and 3D modeling, from a conversation. Work in the drawing you have open in Aircad, including DWG, DXF, STEP, and Rhino 3DM files it opened: read and measure it, model in 3D, build drawing sets, and make reusable commands, as drafts you review.",
+  "version": "1.0.6",
+  "description": "Online CAD for 2D drafting and 3D modeling, right in your conversation. Inspect and view drawings inline, model in 3D, build drawing sets, and import or export DWG, DXF, STEP, 3DM, GLB, STL, OBJ, SVG, and PDF.",
   "mcpServers": {
     "aircad": {
       "httpUrl": "https://mcp.aircad.com/mcp"

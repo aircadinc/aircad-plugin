@@ -38,24 +38,27 @@ the rest as instances, as the server instructions describe. Put parts on
 layers named for what they are when the file has none that fit. Use
 `cad.ui.explain` to list the parts and the sizes you used.
 
-Every `run_edit_script` replaces the draft still waiting in the file. So
-unless the user has turned on Auto-apply file edits, don't split the model
-across several scripts and expect them to add up: either build it all in one
-script, or stop after each part and ask the user to apply it before the
-next. For a large model, building it part by part with the user applying
-each step is often clearer for them anyway.
+When working in an open Aircad tab without Auto-apply file edits, every
+`run_edit_script` replaces the draft still waiting in the file — either
+build the whole model in one script, or stop after each part and ask the
+user to apply it before the next. When working directly in chat (no open
+tab, `applied: true`), each script commits immediately as a version in the
+file's history, so you can iterate cleanly across steps.
 
 ## 4. Check it from two sides
 
-After the draft is on the canvas, look at it before you report. Turn the
-view with a short `run_query_script` that calls `cad.editor.setView` and
-`cad.editor.fit`, then take a `screenshot`; do it again from a second
-direction. A perspective and a front or side view catch most mistakes. Turn
-the view from a query script, not an edit script: a new `run_edit_script`
-would replace the draft you're checking. End on a view that shows the whole
-model. Fix what is wrong (a part
-floating above another, a part through a wall, a block placed at the wrong
-base point) with a new version of the whole script.
+After building, inspect the model before you report.
+- When working directly in chat (`applied: true`): call `screenshot` once
+  with `views` to inspect multiple angles in a single call (for example
+  `views: [{ view: "iso" }, { view: "front" }, { view: "top" }]`), fix any
+  mistake with another `run_edit_script`, and finish with `show_file` so the
+  user sees the interactive viewer right in the conversation.
+- When working in an open Aircad tab with a draft waiting: turn the view
+  with a short `run_query_script` that calls `cad.editor.setView` and
+  `cad.editor.fit`, then take a `screenshot`; do it again from a second
+  direction. Turn the view from a query script, not an edit script (a new
+  `run_edit_script` would replace the draft you're checking), and end on a
+  view that shows the whole model.
 
 Measure what matters with `run_query_script` rather than judging from the
 picture: overall extents, the gap between parts that should touch, the count
@@ -64,8 +67,8 @@ of each block's instances.
 ## 5. Report
 
 Say in two or three sentences what you built, its overall size, and what you
-estimated. If the draft is waiting, say it's waiting for them to apply in
-Aircad.
+estimated. If a draft is waiting in an open Aircad tab, say it's waiting for
+them to apply in Aircad.
 
 When the user asks how a command or feature works while you model, call
 `docs_search` and link the page.

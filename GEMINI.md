@@ -1,8 +1,10 @@
 # Aircad
 
 This extension connects the Aircad MCP server (`https://mcp.aircad.com/mcp`),
-which works on the files the user has open in Aircad. Its server
-instructions explain sessions, drafts, and the script API; follow them.
+which works directly on the user's Aircad files in chat — inspecting, viewing,
+modeling, importing, and exporting without needing an open tab — as well as
+live files open in Aircad. Its server instructions explain file targeting,
+the inline viewer, drafts, import/export, and the script API; follow them.
 
 For longer workflows, read the skill that fits the request:
 
