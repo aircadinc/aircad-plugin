@@ -11,7 +11,7 @@
     {
       "name": "aircad",
       "source": "./",
-      "description": "Online CAD for 2D drafting and 3D modeling, right in your conversation. Inspect and view drawings inline, model in 3D, build drawing sets, and import or export DWG, DXF, STEP, 3DM, GLB, STL, OBJ, SVG, and PDF."
+      "description": "Get professional drawings without knowing CAD. Create and edit 2D drawings and 3D models in chat—view inline, build dimensioned drawing sets, and import or export DWG, DXF, STEP, 3DM, and PDF."
     }
   ]
 }

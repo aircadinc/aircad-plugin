@@ -1,15 +1,15 @@
 # Aircad
 
-Draft and model in [Aircad](https://aircad.com), online CAD for 2D drafting
-and 3D modeling, from a conversation with your assistant. The plugin connects
-the Aircad MCP server and adds skills for modeling, drawing sets, and
-reusable commands.
+Get professional drawings without knowing CAD. [Aircad](https://aircad.com)
+brings precise 2D drafting and 3D modeling right into your conversation—no CAD
+experience or open browser tab required. The plugin connects the Aircad MCP
+server and adds skills for modeling, drawing sets, and reusable commands.
 
-Aircad opens and saves DWG and DXF drawings with their layouts, blocks, and
-dimensions; imports and exports STEP, Rhino 3DM, glTF and GLB, STL, and OBJ;
-imports SVG; and exports drawing sets to PDF. Your assistant works directly on
-your Aircad files in chat — viewing drawings inline, modeling in 3D, and
-importing or exporting files — with no open browser tab required.
+Describe what you need, drop in a sketch or reference photo, or upload an
+existing file. Your assistant works directly on your Aircad drawings in chat:
+viewing drawings inline, modeling in 3D, laying out dimensioned drawing sets
+with plans, elevations, sections, and title blocks, and importing or exporting
+DWG, DXF, STEP, Rhino 3DM, glTF and GLB, STL, OBJ, SVG, and PDF.
 
 It works in Claude (web, desktop, mobile, Cowork, and Claude Code), ChatGPT
 and Codex, Antigravity, and Gemini CLI.
