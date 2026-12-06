@@ -1,7 +1,7 @@
 {
   "name": "aircad",
   "displayName": "Aircad",
-  "version": "1.0.6",
+  "version": "1.0.7",
   "description": "Online CAD for 2D drafting and 3D modeling, right in your conversation. Inspect and view drawings inline, model in 3D, build drawing sets, and import or export DWG, DXF, STEP, 3DM, GLB, STL, OBJ, SVG, and PDF.",
   "author": {
     "name": "Aircad, Inc.",
